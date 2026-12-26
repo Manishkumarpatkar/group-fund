@@ -1,0 +1,171 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  padding: 15px;
+}
+
+header {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 27px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #bfdbfe;
+}
+
+main {
+  max-width: 750px;
+  margin: auto;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+.card h3 {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  color: #2563eb;
+  font-size: 23px;
+}
+
+.panel {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+.panel h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.panel h3 {
+  margin: 15px 0 10px;
+  font-size: 16px;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 7px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+.member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 5px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.member-info {
+  min-width: 0;
+}
+
+.member-info strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.paid {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.pending {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+#loginMessage,
+#addMessage,
+#paymentMessage {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 20px 0;
+}
+
+.history-item {
+  padding: 12px 5px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (min-width: 600px) {
+  .dashboard {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

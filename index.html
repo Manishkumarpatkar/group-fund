@@ -1,0 +1,87 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group Fund</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <header>
+    <h1>GROUP FUND</h1>
+    <p>Friends Monthly Savings</p>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <div class="card">
+        <h3>Total Savings</h3>
+        <h2 id="total">₹0</h2>
+      </div>
+      <div class="card">
+        <h3>Total Members</h3>
+        <h2 id="members">0</h2>
+      </div>
+      <div class="card">
+        <h3>Monthly Amount</h3>
+        <h2>₹200</h2>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Members</h2>
+      <div id="member-list">Loading members...</div>
+    </section>
+
+    <section class="panel" id="loginBox">
+      <h2>Admin Login</h2>
+      <input id="adminEmail" type="email" placeholder="Admin Email">
+      <input id="adminPassword" type="password" placeholder="Password">
+      <button id="loginBtn">Login</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section class="panel hidden" id="adminControls">
+      <h2>Admin Panel</h2>
+
+      <h3>Add New Member</h3>
+      <input id="newName" type="text" placeholder="Member Name">
+      <input id="newPhone" type="tel" placeholder="WhatsApp Number">
+      <button id="addMemberBtn">Add Member</button>
+      <p id="addMessage"></p>
+
+      <hr>
+
+      <h3>Add / Update Payment</h3>
+      <select id="selectMember">
+        <option value="">Select Member</option>
+      </select>
+      <input id="newAmount" type="number" placeholder="Payment Amount">
+      <input id="paymentMonth" type="month">
+      <button id="savePaymentBtn">Save Payment</button>
+      <p id="paymentMessage"></p>
+
+      <hr>
+      <button id="logoutBtn">Logout</button>
+    </section>
+
+    <section class="panel">
+      <h2>Payment History</h2>
+      <select id="historyMember">
+        <option value="">Select Member</option>
+      </select>
+      <div id="historyList">Select a member to view history.</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Group Fund Management</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
